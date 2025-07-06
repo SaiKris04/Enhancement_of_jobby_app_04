@@ -1,0 +1,200 @@
+.jobs-section {
+  background-color: #000000;
+  padding: 20px;
+  height: 100vh;
+  display: flex;
+  overflow: auto;
+}
+
+.profile-section {
+  width: 30%;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-right: 15px;
+}
+
+.profile-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  width: 250px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  background-size: cover;
+  height: 165px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.profile-image {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 5px;
+}
+
+.profile-name {
+  font-family: 'Roboto';
+  font-size: 15px;
+  font-weight: 500;
+  color: #6366f1;
+  margin-bottom: 5px;
+}
+
+.profile-title {
+  color: #64748b;
+  font-family: 'Roboto';
+  font-size: 13px;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+
+.loader-container {
+  text-align: center;
+}
+
+.failure-view {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 18px;
+}
+
+.hr-line {
+  width: 250px;
+  border: 1px solid #7e858e;
+  margin-bottom: 12px;
+  align-self: flex-start;
+  margin-left: 0px;
+}
+
+.employment-heading {
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 500;
+  color: #f8fafc;
+  margin-bottom: 10px;
+}
+
+.employ-list-container {
+  list-style-type: none;
+  padding-left: 0px;
+  display: flex;
+  flex-direction: column;
+}
+
+.employ-list {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.checkbox-input {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.checkbox-label {
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 400;
+  color: #f1f5f9;
+  cursor: pointer;
+}
+
+.jobs-search-section {
+  width: 70%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.search-container {
+  border: 1px solid #7e858e;
+  border-radius: 6px;
+  width: 300px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 35px;
+  margin-bottom: 15px;
+}
+
+.search-input {
+  color: #f1f5f9;
+  outline: none;
+  border: none;
+  background-color: transparent;
+  font-family: 'Roboto';
+  font-size: 15px;
+  font-weight: 400;
+  padding: 8px;
+}
+
+.search-button {
+  background-color: #272727;
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 6px;
+  border: none;
+  height: 34px;
+  width: 50px;
+  cursor: pointer;
+}
+
+.search-icon {
+  color: #f8fafc;
+  font-size: 15px;
+}
+
+.jobs-container {
+  display: flex;
+  flex-direction: column;
+  list-style-type: none;
+  padding-left: 0px;
+}
+
+.failure-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.failure-image {
+  width: 500px;
+  margin-bottom: 10px;
+}
+
+.failure-heading {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 35px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.failure-text {
+  color: #7e858e;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 400;
+  margin-bottom: 8px;
+}
+
+.retry {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.retry-button {
+  cursor: pointer;
+  height: 35px;
+  width: 120px;
+  text-align: center;
+  border: none;
+  border-radius: 7px;
+  background-color: #4f46e5;
+  color: #ffffff;
+}

@@ -1,0 +1,110 @@
+.card-list-container {
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background-color: #272727;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.company-logo-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.company-logo {
+  height: 40px;
+  width: 40px;
+  margin-right: 10px;
+}
+
+.title-container {
+  display: flex;
+  flex-direction: column;
+  height: 60px;
+}
+
+.title {
+  font-family: 'Roboto';
+  font-size: 15px;
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.star-icon {
+  font-size: 14px;
+  color: #fbbf24;
+  margin-right: 7px;
+}
+
+.rating {
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 400;
+  color: #ffffff;
+  margin-top: 0px;
+  display: flex;
+  align-items: center;
+}
+
+.location-salary-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.location-container {
+  display: flex;
+  flex-direction: row;
+}
+
+.location-icon {
+  font-size: 13px;
+  color: #f8fafc;
+  margin-right: 5px;
+}
+
+.location {
+  font-family: 'Roboto';
+  font-size: 12px;
+  font-weight: 400;
+  color: #cbd5e1;
+  display: flex;
+  align-items: center;
+}
+
+.location-1 {
+  margin-right: 15px;
+}
+
+.salary-package {
+  font-size: 16px;
+  font-weight: 500;
+  font-family: 'Roboto';
+  color: #f1f5f9;
+}
+
+.horizontal-line {
+  width: 100%;
+  margin-bottom: 10px;
+  border: 1px solid #7e858e;
+}
+
+.description {
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'Roboto';
+  color: #f1f5f9;
+  margin-bottom: 5px;
+}
+
+.link-text {
+  text-decoration: none;
+  cursor: pointer;
+}

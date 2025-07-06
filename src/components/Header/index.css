@@ -1,0 +1,47 @@
+.header-section {
+  padding: 40px;
+  background-color: #272727;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.website-logo {
+  width: 140px;
+  height: 45px;
+}
+
+.links-container {
+  display: flex;
+  align-items: center;
+  list-style-type: none;
+}
+
+.link-text {
+  text-decoration: none;
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 500;
+  color: #f8fafc;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+.link-text-1 {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.logout-button {
+  background-color: #6366f1;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 500;
+  height: 30px;
+  text-align: center;
+  width: 150px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
